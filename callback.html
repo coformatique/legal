@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>QuickBooks connected · Coformatique books reader</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; color: #1b1b1b; background: #fff; }
+  button { font: inherit; padding: .4rem .9rem; cursor: pointer; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #161616; } }
+</style>
+</head>
+<body>
+<h1>QuickBooks authorization received</h1>
+<p>Copy this page's full address and paste it at the terminal prompt of the Coformatique books reader. The address carries a one-time code that only works with the reader's own credentials, for a few minutes.</p>
+<p><button type="button" id="copy">Copy this page's address</button> <span id="done" hidden>Copied.</span></p>
+<p>This page sends nothing anywhere; you can close it once the terminal confirms the connection.</p>
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    navigator.clipboard.writeText(location.href).then(function () {
+      document.getElementById('done').hidden = false;
+    });
+  });
+</script>
+</body>
+</html>

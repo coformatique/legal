@@ -1,0 +1,6 @@
+QuickBooks authorization received.
+
+Copy this page's full address from the address bar and paste it at the
+terminal prompt of the Coformatique books reader. The address carries a
+one-time code that works only with the reader's own credentials, for a few
+minutes. You can close this page once the terminal confirms the connection.
